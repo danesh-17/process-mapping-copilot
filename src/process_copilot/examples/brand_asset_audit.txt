@@ -1,0 +1,6 @@
+Process: Monthly brand asset audit
+Owner: Brand
+Frequency: monthly
+1. Brand Manager | Shared drive | List current brand assets | 30 min | repetitive, manual_copy
+2. Brand Manager | Shared drive | Spot outdated logos and decide what to retire | 40 min | judgment
+3. Brand Manager | Excel | Update the tracking sheet | 20 min | repetitive

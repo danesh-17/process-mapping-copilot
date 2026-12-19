@@ -1,0 +1,6 @@
+Process: Nightly promo price sync check
+Owner: E-commerce Operations
+Frequency: daily
+1. Ops | Pricing tool | Export promo prices | 8 min | repetitive, manual_copy
+2. Ops | Web admin | Export live site prices | 8 min | repetitive, manual_copy
+3. Ops | Excel | Compare and list the mismatches | 12 min | repetitive, rules_based, manual_copy

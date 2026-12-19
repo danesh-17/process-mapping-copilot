@@ -1,0 +1,12 @@
+Process: Weekly campaign performance report
+Owner: Marketing Operations
+Frequency: 8/month
+Pain: numbers are copied between three tools by hand
+Pain: commentary is rewritten from scratch every week
+1. Analyst | Salesforce | Export campaign results | 30 min | repetitive, manual_copy
+2. Analyst | Listrak | Export email statistics | 25 min | repetitive, manual_copy
+3. Analyst | Excel | Merge and reconcile the two exports | 60 min | repetitive, rules_based, manual_copy
+4. Analyst | Excel | Decide which anomalies to flag | 30 min | judgment
+5. Analyst | PowerPoint | Write the narrative commentary | 45 min | text_heavy, judgment
+6. Manager | Email | Review and approve the deck | 20 min | approval
+7. Analyst | Email | Send the report to leadership | 5 min | repetitive, rules_based

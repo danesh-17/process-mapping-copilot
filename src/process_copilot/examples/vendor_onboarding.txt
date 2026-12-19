@@ -1,0 +1,9 @@
+Process: Vendor onboarding
+Owner: Procurement
+Frequency: 20/month
+Pain: vendors wait weeks and keep emailing for status
+1. Procurement | Email | Send onboarding form to the vendor | 10 min | repetitive, rules_based
+2. Vendor | Portal | Vendor completes the forms | 2 days | waiting
+3. Legal | SharePoint | Legal review queue | 3 days | waiting
+4. Finance | ERP | Finance review queue | 1 day | waiting
+5. Procurement | ERP | Create the vendor record | 20 min | repetitive, manual_copy

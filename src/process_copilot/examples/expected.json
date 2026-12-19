@@ -1,0 +1,15 @@
+{
+ "weekly_campaign_report":  {"steps": 7, "labor_hours_month": 28.67, "handoffs": 2, "saved_hours_expected": 15.2, "verdict": "good_candidate",
+   "modes": ["automate", "automate", "automate", "keep_human", "assist", "keep_human", "automate"]},
+ "credit_exception_review": {"steps": 4, "labor_hours_month": 25.0, "handoffs": 2, "verdict": "not_a_fit",
+   "modes": ["assist", "keep_human", "keep_human", "automate"]},
+ "vendor_onboarding":       {"steps": 5, "labor_hours_month": 10.0, "handoffs": 4, "verdict": "fix_process_first",
+   "modes": ["automate", "streamline", "streamline", "streamline", "automate"]},
+ "brand_asset_audit":       {"steps": 3, "labor_hours_month": 1.5, "handoffs": 0, "verdict": "low_value",
+   "modes": ["automate", "keep_human", "assist"]},
+ "price_sync_check":        {"steps": 3, "labor_hours_month": 9.8, "handoffs": 0, "saved_hours_expected": 7.84, "verdict": "simple_automation_not_ai",
+   "modes": ["automate", "automate", "automate"]},
+ "complaint_triage":        {"steps": 4, "labor_hours_month": 106.67, "handoffs": 1, "saved_hours_expected": 42.67, "verdict": "good_candidate",
+   "modes": ["automate", "assist", "assist", "keep_human"]},
+ "incomplete_interview":    {"steps": 3, "verdict": "needs_more_info"}
+}

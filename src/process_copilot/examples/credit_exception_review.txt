@@ -1,0 +1,7 @@
+Process: Credit limit exception review
+Owner: Retail Credit
+Frequency: 20/month
+1. Underwriter | Core system | Pull account history | 15 min | lookup, manual_copy, sensitive_data
+2. Underwriter | Core system | Assess the exception against credit policy | 40 min | judgment, regulated, sensitive_data
+3. Credit Officer | Email | Approve or decline the exception | 10 min | approval, regulated
+4. Underwriter | Core system | Record the decision and notify the branch | 10 min | repetitive, rules_based

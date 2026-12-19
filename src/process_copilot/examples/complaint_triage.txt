@@ -1,0 +1,8 @@
+Process: Customer complaint handling
+Owner: Customer Care
+Frequency: 400/month
+Pain: agents re-type order details into the reply
+1. Agent | Helpdesk | Read and categorize the ticket | 3 min | text_heavy, repetitive
+2. Agent | Order system | Look up the order | 4 min | lookup, manual_copy
+3. Agent | Helpdesk | Draft the reply | 6 min | text_heavy, repetitive, relationship
+4. Team Lead | Helpdesk | Approve refunds | 3 min | approval

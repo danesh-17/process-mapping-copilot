@@ -1,0 +1,5 @@
+Process: Returns exception handling
+Owner: Customer Care
+1. Agent | Helpdesk | Collect the details | ? | repetitive
+2. Agent | Order system | Check the exception rules | | rules_based
+3. Agent | Helpdesk | Reply to the customer | 5 min | text_heavy
